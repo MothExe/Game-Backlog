@@ -5,6 +5,8 @@
 ![Status](https://img.shields.io/badge/Status-Alpha-yellow)
 ![Open Source](https://img.shields.io/badge/Open_Source-Yes-brightgreen)
 ![Storage](https://img.shields.io/badge/Storage-JSON-lightgrey)
+
+
 Basically a game backlog so u can store all ur games without using the notepad or ur notes in the phone. Currently for PC only, maybe someday I'll make a mobile version
 
 
