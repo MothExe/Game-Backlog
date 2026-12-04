@@ -1,15 +1,8 @@
 {
     "games": [
-        {
-            "name": "ULTRAKILL",
-            "score": 10,
-            "genre": "shooter",
-            "hours": 500.0,
-            "status": "completed"
-        }
     ],
     "wishlist": [
-        "doe"
+       
     ],
     "known_genres": {
         "action": "Action",
