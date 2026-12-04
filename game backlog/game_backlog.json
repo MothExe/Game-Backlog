@@ -1,0 +1,26 @@
+{
+    "games": [
+        {
+            "name": "ULTRAKILL",
+            "score": 10,
+            "genre": "shooter",
+            "hours": 500.0,
+            "status": "completed"
+        }
+    ],
+    "wishlist": [
+        "doe"
+    ],
+    "known_genres": {
+        "action": "Action",
+        "adventure": "Adventure",
+        "rpg": "Role-Playing Game",
+        "shooter": "Shooter",
+        "strategy": "Strategy",
+        "simulation": "Simulation",
+        "sports": "Sports",
+        "puzzle": "Puzzle",
+        "platformer": "Platformer",
+        "horror": "Horror"
+    }
+}
